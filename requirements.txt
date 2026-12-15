@@ -1,2 +1,7 @@
 openpyxl 
 python-dotenv
+streamlit
+pandas
+openpyxl
+plotly
+python-dotenv
